@@ -12,3 +12,4 @@
 
 - [Sổ mô hình](../ket-qua/so-mo-hinh.json), [bảng sáu tháng](../ket-qua/theo-doi.md), [nhật ký thay đổi](../du-lieu/nhat-ky-thay-doi.csv), [cổng và phân quyền](../du-lieu/tom-tat-vong-doi-mo-hinh.md). Đã chạy `python scripts/tai_hien.py --thang T6` trên mô hình đã đăng ký.
 - Phần Role 3 (`nguong.csv`, `nhat-ky-giam-sat.csv`, mục 2 và 4 của báo cáo, gồm cả việc đề xuất ngưỡng và xếp loại từng tháng) cùng mục B0, B1, B4 của Phần B do trợ lý AI Claude Code soạn theo yêu cầu của @emvuthosan, số liệu lấy từ [bảng sáu tháng](../ket-qua/theo-doi.md) và [cảnh báo](../ket-qua/canh-bao.md).
+- Claude Code cũng điền tờ trả lời Phần C và đối chiếu mục 6 với văn bản gốc: [lệnh SEC 34-70694](https://www.sec.gov/litigation/admin/2013/34-70694.pdf) (¶19), [báo cáo NYDFS](https://www.dfs.ny.gov/system/files/documents/2021/03/rpt_202103_apple_card_investigation.pdf) (trang 2, 5, 6), [SR 11-7](https://www.federalreserve.gov/boarddocs/srletters/2011/sr1107a1.pdf) (trang 11, 13, 15).
