@@ -35,7 +35,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 ### @LETHESHIYING
 
 - Việc đã làm với hỗ trợ của Codex: hoàn thiện năm cổng, tạo sổ 2.0 gồm cả lần chuyển bị từ chối, soạn đề xuất cho Ủy ban và tích hợp Charter.
-- Điều học được: thành viên tự bổ sung sau khi xem lại lần từ chối ở bước 2.
+- Điều học được: Qua lần chuyển bị từ chối ở bước 2, mình hiểu vì sao phải lưu cả lần duyệt thất bại. Nhờ có dòng đó, mình có thể chỉ ra rằng nhóm phát triển đã thử tự đưa phiên bản 2.0 vào vận hành. Hai dòng tiếp theo cho thấy chủ hệ thống đã chuyển mô hình sang kiểm định trước khi Ủy ban Quản trị AI duyệt triển khai.
 
 ### @kienHD03
 
