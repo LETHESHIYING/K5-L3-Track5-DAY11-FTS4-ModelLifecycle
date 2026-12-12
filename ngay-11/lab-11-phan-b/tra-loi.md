@@ -6,20 +6,18 @@
 
 | Câu | H0 | H1 | α | Một phía hay hai phía |
 |---|---|---|---|---|
-| PSI tháng t | Tháng t là mẫu ngẫu nhiên n = 800 rút từ cùng phân phối với hồ sơ kiểm định; PSI > 0 chỉ do nhiễu lấy mẫu | Phân phối ít nhất một đặc trưng của tháng t đã khác lúc kiểm định | 0.01 cho PSI lớn nhất trong 4 đặc trưng (so với phân phối bootstrap) | Một phía (chỉ phía PSI lớn; PSI không âm) |
-| Đặc trưng × tháng | Phân phối các khoảng của đặc trưng trong tháng giống lúc kiểm định | Phân phối đã khác ở ít nhất một khoảng | 0.05 mỗi ô; với 24 ô dùng thêm Bonferroni (0.05/24) và Benjamini–Hochberg (FDR 0.05) | Một phía theo thống kê χ² (chỉ đuôi lớn; không đặt trước hướng thay đổi của từng khoảng) |
-| Tỷ lệ duyệt theo thời gian | Tỷ lệ đề xuất duyệt giữ mức lúc kiểm định, không có điểm đổi | Mức trung bình đã dịch chuyển từ một quyết định nào đó | CUSUM k = 0.5, h = 5, tương ứng khoảng 1/465 báo động sai mỗi quan sát mỗi phía (ARL0 ≈ 465) | Hai phía (cả tăng lẫn giảm) |
-| DI giới tính tháng t | DI thật của tháng t ≥ 0.80 (không có tác động bất lợi) | DI thật của tháng t < 0.80 | 0.025 một phía, tương đương KTC bootstrap 95% hai phía: bác bỏ H0 khi cận trên KTC < 0.80; KTC chứa 0.80 nghĩa là chưa đủ bằng chứng chứ không phải đạt | Một phía (chỉ phía DI thấp) |
-
-Đăng ký trước khi chạy `scripts/kiem_dinh.py`; chưa ai trong nhóm xem `ket-qua/phan-b-*.md`.
+| PSI tháng t | Đầu vào tháng t cùng phân phối với 977 hồ sơ kiểm định | Phân phối đầu vào tháng t khác lúc kiểm định (PSI lớn nhất cao hơn mức nhiễu) | 0.01 | Một phía (PSI lớn) |
+| Đặc trưng × tháng | Đặc trưng đó trong tháng đó cùng phân phối với lúc kiểm định | Phân phối khác lúc kiểm định | 0.05, hiệu chỉnh Bonferroni và BH trên 24 phép | Một phía (χ² lớn) |
+| Tỷ lệ duyệt theo thời gian | Tỷ lệ đề xuất duyệt giữ nguyên mức T1–T2 | Tỷ lệ đề xuất duyệt tăng hoặc giảm so với T1–T2 | CUSUM k = 0,5, h = 5 (ARL0 khoảng 465 mỗi phía) | Hai phía |
+| DI giới tính tháng t | DI ≥ 0,80 | DI < 0,80 | 0.025 (cận trên KTC 95% dưới 0,80) | Một phía (DI thấp) |
 
 ## 1 · PSI dưới H0
 
 - Phân vị 99 của PSI lớn nhất dưới H0: 0.019
-- Các tháng bác bỏ H0 ở α đã đăng ký: T3, T4, T5, T6 (p bootstrap 0.0005 ở cả bốn tháng, nhỏ hơn α = 0.01; T1 p = 0.1059 và T2 p = 0.3018 không bác bỏ)
-- Ở n = 800, ngưỡng 0,10 khắt khe hay lỏng so với phân phối không, vì sao: Lỏng. Dưới H0 PSI lớn nhất chỉ có phân vị 99 là 0.019 và giá trị lớn nhất trong 2000 mẫu là 0.029, nên 0.10 cao gấp hơn 5 lần phân vị 99. Gần như không có báo động sai, nhưng một trôi thật với PSI từ 0.03 đến 0.09 đã vượt phân phối không mà quy tắc 0.10 vẫn bỏ qua. Ngưỡng 0.10 không gắn với tỷ lệ báo động sai nào.
-- (Không chấm điểm) Ngưỡng χ² hệ số 1/N có khớp p99 bootstrap không? Vì sao hệ số là 1/N chứ không phải 1/M + 1/N: Khớp: 0.017, 0.014, 0.017, 0.012 ở bốn đặc trưng, đúng bằng p99 bootstrap. Bootstrap giữ cố định 977 hồ sơ gốc và chỉ rút lại 800 hồ sơ tháng, nên nhiễu chỉ đến từ mẫu tháng (1/N). Hệ số 1/M + 1/N dành cho trường hợp cả hai tập đều là mẫu và cho ngưỡng lệch gần gấp đôi (0.030 so với 0.017).
-- T4 và T6 đều có p bootstrap nhỏ nhất có thể, vậy hai tháng nghiêm trọng như nhau không, vì sao: Không. Cả hai chạm p = 0.0005 (giá trị nhỏ nhất với 2000 mẫu) nhưng PSI T4 là 1.286, cao hơn T6 (0.173) khoảng 7 lần. p-value chỉ nói khó là nhiễu, không nói độ lớn; phải báo cả PSI. Với T6 còn phải lưu ý nguyên nhân chính không nằm ở đầu vào mà ở ngưỡng bị đổi.
+- Các tháng bác bỏ H0 ở α đã đăng ký: T3, T4, T5, T6 (p = 0.0005, nhỏ hơn α = 0.01). T1 (p = 0.1059) và T2 (p = 0.3018) không bác bỏ.
+- Ở n = 800, ngưỡng 0,10 khắt khe hay lỏng so với phân phối không, vì sao: Lỏng: 0.10 cao hơn khoảng 5 lần phân vị 99 (0.019) và cao hơn cả giá trị lớn nhất trong 2000 mẫu (0.029). Thay đổi nhỏ hơn 0.10 vẫn có thể khó là nhiễu, nhưng có đáng can thiệp hay không là câu hỏi về độ lớn.
+- (Không chấm điểm) Ngưỡng χ² hệ số 1/N có khớp p99 bootstrap không? Vì sao hệ số là 1/N chứ không phải 1/M + 1/N: Khớp: ngưỡng χ² 99% với hệ số 1/N là 0.017, 0.014, 0.017, 0.012, đúng bằng p99 bootstrap của bốn đặc trưng. Bootstrap giữ cố định tập gốc và chỉ rút lại tháng, nên chỉ có nhiễu lấy mẫu của N.
+- T4 và T6 đều có p bootstrap nhỏ nhất có thể, vậy hai tháng nghiêm trọng như nhau không, vì sao: Không. 0.0005 chỉ là mức sàn 1/2001 của 2000 mẫu; độ lớn khác xa nhau (PSI 1.286 ở điểm bài kiểm tra so với 0.173 ở số năm kinh nghiệm). Vấn đề chính của T6 là ngưỡng quyết định bị đổi, PSI đầu vào không đo được điều đó.
 
 ## 2 · Đa kiểm định
 
@@ -36,9 +34,9 @@
 
 ## 4 · Lực kiểm định của DI
 
-- Các tháng có KTC 95% không chứa 0,80: T4 và T6. T4 có KTC [0.91, 1.00] nằm trên 0.80 (không có tác động bất lợi), T6 có KTC [0.50, 0.75] nằm dưới 0.80 (bằng chứng DI thấp). T5 có DI 0.83 với KTC [0.71, 0.96] vẫn chứa 0.80 nên chưa đủ bằng chứng dù điểm DI đã thấp.
-- Số ứng viên nữ cần để phát hiện DI = 0,80: 362 (khoảng 4 tháng gộp ở mức khoảng 100 nữ mỗi tháng; là cận dưới vì bỏ qua nhiễu của nhóm nam)
-- Nhóm đề xuất giám sát DI thế nào cho Ủy ban: Báo DI kèm KTC 95% và số nữ, không chỉ điểm DI. Gộp luỹ kế 3 đến 4 tháng (khoảng 360 nữ) làm phép kiểm chính; theo dõi từng tháng chỉ để cảnh báo sớm. Cảnh báo khi cận dưới KTC xuống dưới 0.80, dừng khi cận trên xuống dưới 0.80 (như T6), và coi KTC chứa 0.80 là chưa đủ bằng chứng chứ không phải đạt. Ở T5 (283 nữ) gộp hai tháng sẽ cho kết luận chắc hơn. Cần chạy kèm CUSUM trên tỷ lệ duyệt theo giới để phát hiện nhanh hơn.
+- Các tháng có KTC 95% không chứa 0,80: T4 [0.91, 1.00] và T6 [0.50, 0.75]. T4 nằm hẳn trên 0,80; chỉ T6 nằm hẳn dưới nên bác bỏ H0 đã đăng ký. T5 [0.71, 0.96] chứa 0,80, tức chưa đủ bằng chứng, không phải là đạt.
+- Số ứng viên nữ cần để phát hiện DI = 0,80: 362 (khoảng 4 tháng gộp với 100 nữ mỗi tháng), là cận dưới.
+- Nhóm đề xuất giám sát DI thế nào cho Ủy ban: Báo cáo DI hằng tháng kèm số nữ và KTC 95%, giữ mốc 0.85 / 0.80 để sàng lọc và điều tra. Kết luận thống kê dựa trên DI gộp trượt đến khi đủ ít nhất 362 nữ, tính lại từ đầu sau mỗi thay đổi đã ghi trong nhật ký. KTC nằm hẳn dưới 0,80 thì xử lý ngay, không chờ đủ cỡ mẫu.
 
 ## 5 · Monitoring theatre
 
