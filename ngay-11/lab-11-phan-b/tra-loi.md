@@ -13,11 +13,11 @@
 
 ## 1 · PSI dưới H0
 
-- Phân vị 99 của PSI lớn nhất dưới H0: …
-- Các tháng bác bỏ H0 ở α đã đăng ký: …
-- Ở n = 800, ngưỡng 0,10 khắt khe hay lỏng so với phân phối không, vì sao: …
-- (Không chấm điểm) Ngưỡng χ² hệ số 1/N có khớp p99 bootstrap không? Vì sao hệ số là 1/N chứ không phải 1/M + 1/N: …
-- T4 và T6 đều có p bootstrap nhỏ nhất có thể, vậy hai tháng nghiêm trọng như nhau không, vì sao: …
+- Phân vị 99 của PSI lớn nhất dưới H0: 0.019
+- Các tháng bác bỏ H0 ở α đã đăng ký: T3, T4, T5, T6 (p = 0.0005, nhỏ hơn α = 0.01). T1 (p = 0.1059) và T2 (p = 0.3018) không bác bỏ.
+- Ở n = 800, ngưỡng 0,10 khắt khe hay lỏng so với phân phối không, vì sao: Lỏng: 0.10 cao hơn khoảng 5 lần phân vị 99 (0.019) và cao hơn cả giá trị lớn nhất trong 2000 mẫu (0.029). Thay đổi nhỏ hơn 0.10 vẫn có thể khó là nhiễu, nhưng có đáng can thiệp hay không là câu hỏi về độ lớn.
+- (Không chấm điểm) Ngưỡng χ² hệ số 1/N có khớp p99 bootstrap không? Vì sao hệ số là 1/N chứ không phải 1/M + 1/N: Khớp: ngưỡng χ² 99% với hệ số 1/N là 0.017, 0.014, 0.017, 0.012, đúng bằng p99 bootstrap của bốn đặc trưng. Bootstrap giữ cố định tập gốc và chỉ rút lại tháng, nên chỉ có nhiễu lấy mẫu của N.
+- T4 và T6 đều có p bootstrap nhỏ nhất có thể, vậy hai tháng nghiêm trọng như nhau không, vì sao: Không. 0.0005 chỉ là mức sàn 1/2001 của 2000 mẫu; độ lớn khác xa nhau (PSI 1.286 ở điểm bài kiểm tra so với 0.173 ở số năm kinh nghiệm). Vấn đề chính của T6 là ngưỡng quyết định bị đổi, PSI đầu vào không đo được điều đó.
 
 ## 2 · Đa kiểm định
 
@@ -34,9 +34,9 @@
 
 ## 4 · Lực kiểm định của DI
 
-- Các tháng có KTC 95% không chứa 0,80: …
-- Số ứng viên nữ cần để phát hiện DI = 0,80: …
-- Nhóm đề xuất giám sát DI thế nào cho Ủy ban: …
+- Các tháng có KTC 95% không chứa 0,80: T4 [0.91, 1.00] và T6 [0.50, 0.75]. T4 nằm hẳn trên 0,80; chỉ T6 nằm hẳn dưới nên bác bỏ H0 đã đăng ký. T5 [0.71, 0.96] chứa 0,80, tức chưa đủ bằng chứng, không phải là đạt.
+- Số ứng viên nữ cần để phát hiện DI = 0,80: 362 (khoảng 4 tháng gộp với 100 nữ mỗi tháng), là cận dưới.
+- Nhóm đề xuất giám sát DI thế nào cho Ủy ban: Báo cáo DI hằng tháng kèm số nữ và KTC 95%, giữ mốc 0.85 / 0.80 để sàng lọc và điều tra. Kết luận thống kê dựa trên DI gộp trượt đến khi đủ ít nhất 362 nữ, tính lại từ đầu sau mỗi thay đổi đã ghi trong nhật ký. KTC nằm hẳn dưới 0,80 thì xử lý ngay, không chờ đủ cỡ mẫu.
 
 ## 5 · Monitoring theatre
 

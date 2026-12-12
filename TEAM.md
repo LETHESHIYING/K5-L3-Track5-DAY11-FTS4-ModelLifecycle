@@ -44,7 +44,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @emvuthosan
 
-- Việc đã làm với hỗ trợ của Claude Code: bốn cặp ngưỡng, nhật ký giám sát sáu tháng, mục 2 và 4 báo cáo.
+- Việc đã làm với hỗ trợ của Claude Code: bốn cặp ngưỡng, nhật ký giám sát sáu tháng, mục 2 và 4 báo cáo, B0, B1 và B4.
 - Bàn giao cho Role 1: bốn cặp ngưỡng trùng đề xuất trong Charter. Điểm nên xem lại là TY_LE_KHOP (dừng 0.60): ở T6 tỷ lệ khớp 0.66 không báo gì dù ngưỡng quyết định đã bị đổi, nên cần thêm kiểm tra cấu hình đang chạy với sổ mô hình.
 - Điều học được:
 
