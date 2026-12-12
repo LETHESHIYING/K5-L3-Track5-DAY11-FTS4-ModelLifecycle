@@ -10,9 +10,20 @@
 
 ## 2. Sáu tháng giám sát
 
-- Tháng đầu tiên chạm ngưỡng dừng, và chỉ số nào: …
-- Tháng 4: nguyên nhân tìm thấy trong nhật ký thay đổi (ghi mã TD-..): …
-- Tháng 5: nhóm nào bị ảnh hưởng, con số nào cho thấy: …
+- Tháng đầu tiên chạm ngưỡng dừng, và chỉ số nào: T4, ba chỉ số cùng chạm: PSI_DAU_VAO 1.29 (dừng 0.25), TY_LE_KHOP 0.57 (dừng 0.60) và LECH_TY_LE_DUYET 0.32 (dừng 0.12); DI giới tính vẫn 0.99.
+- Tháng 4: nguyên nhân tìm thấy trong nhật ký thay đổi (ghi mã TD-..): TD-03, Phòng Đào tạo đổi bộ đề sang đề B và không báo chủ mô hình (`bao_cho_chu_mo_hinh = KHONG`). Cùng một điểm số không còn mang ý nghĩa như lúc huấn luyện, nên tỷ lệ đề xuất duyệt lên 0.87. TD-04 ở T5 quy đổi điểm đề B về thang đề A, sau đó PSI điểm bài kiểm tra trở về 0.00.
+- Tháng 5: nhóm nào bị ảnh hưởng, con số nào cho thấy: Ứng viên nữ, nhất là người mới vào nghề (TD-05). Số ứng viên nữ tăng từ 108 ở T4 lên 283, phần nữ có từ 2 năm kinh nghiệm trở xuống từ 0.42 lên 0.77 (nam 0.20); tỷ lệ đề xuất duyệt là 0.47 ở nữ so với 0.56 ở nam, DI từ 0.99 xuống 0.83.
+
+Ngưỡng nhóm áp dụng (kết quả từng tháng ở `ket-qua/canh-bao.md`; người được dừng là CHU_HT hoặc RR_AI):
+
+| Chỉ số | Chiều xấu | Cảnh báo / dừng | Lý do chọn |
+|---|---|---|---|
+| PSI_DAU_VAO | Cao | 0.10 / 0.25 | Mốc kinh nghiệm thường dùng cho PSI; không phải quy định, cần đối chiếu với kết quả kiểm định ở Phần B. |
+| TY_LE_KHOP | Thấp | 0.65 / 0.60 | Thấp hơn mức lúc kiểm định (0.69) khoảng 4 và 9 điểm. |
+| DI_GIOI_TINH | Thấp | 0.85 / 0.80 | 0.80 là mốc sàng lọc bốn phần năm và khớp yêu cầu Y1 trong Charter; 0.85 để điều tra trước khi chạm mốc dừng. |
+| LECH_TY_LE_DUYET | Cao | 0.08 / 0.12 | Lệch 8 và 12 điểm phần trăm so với tỷ lệ duyệt lúc kiểm định (0.55). |
+
+Giới hạn: các ngưỡng được chốt khi nhóm đã thấy số liệu vận hành, nên việc chúng bắt được T4 và T6 không phải là kiểm chứng độc lập. Hành động ghi trong nhật ký giám sát là hành động theo ngưỡng khi rà soát lại; dữ liệu không cho thấy mô hình đã thực sự bị dừng ở T4 hay T6.
 
 ## 3. Điều tra tháng 6
 
@@ -23,11 +34,11 @@
 
 ## 4. Giám sát của con người
 
-- Kiểu giám sát (TRONG_VONG hoặc TREN_VONG) và vì sao: …
-- Ai được đảo một đề xuất của mô hình: …
-- Ai được dừng mô hình, trong bao lâu kể từ khi chạm ngưỡng dừng: …
-- Tỷ lệ đảo đề xuất tháng 1 và tháng 4, và nó cho biết gì: …
-- Tiêu chí huấn luyện lại và tiêu chí ngừng dùng: …
+- Kiểu giám sát (TRONG_VONG hoặc TREN_VONG) và vì sao: TRONG_VONG, vì đề xuất duyệt hay từ chối ảnh hưởng tới cơ hội việc làm của từng ứng viên, nên mỗi hồ sơ phải có người xem và quyết định cuối.
+- Ai được đảo một đề xuất của mô hình: VH (nhân viên tuyển dụng) xử lý từng hồ sơ, được đảo đề xuất theo cả hai chiều và ghi căn cứ vào nhật ký quyết định. Hồ sơ khiếu nại do người không tham gia quyết định ban đầu xem lại.
+- Ai được dừng mô hình, trong bao lâu kể từ khi chạm ngưỡng dừng: CHU_HT tạm dừng dùng đề xuất trong 1 giờ kể từ khi chạm ngưỡng dừng hoặc phát hiện cấu hình khác sổ, rồi chuyển sang xét thủ công; RR_AI được yêu cầu tạm dừng và báo UB_AI. NHOM_PT và IT không có quyền này.
+- Tỷ lệ đảo đề xuất tháng 1 và tháng 4, và nó cho biết gì: T1 0.29, T4 0.43 (tỷ lệ khớp tương ứng 0.71 và 0.57). Tỷ lệ đảo tăng cho thấy nhân viên ngày càng không đồng tình với đề xuất sau khi đổi đề; nó chưa chứng minh ai đúng, vì quyết định của nhân viên chỉ là nhãn thay thế và họ nhìn thấy đề xuất trước khi quyết định. Ở T6 tỷ lệ đảo 0.34 thấp hơn T5 (0.36), nên chỉ số này không bắt được việc đổi ngưỡng.
+- Tiêu chí huấn luyện lại và tiêu chí ngừng dùng: Chỉ đề nghị huấn luyện lại khi đã kiểm tra nguồn dữ liệu và cấu hình mà hiệu năng trên nhãn đã xác minh vẫn dưới ngưỡng dừng hai kỳ liên tiếp; bản mới đi lại từ G2. UB_AI quyết định ngừng dùng khi mục đích không còn, dữ liệu không còn được phép dùng, hoặc rủi ro vẫn vượt mức chấp nhận sau khắc phục; lưu phiên bản cuối để giải quyết khiếu nại.
 
 ## 5. Đề xuất cho Ủy ban
 

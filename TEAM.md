@@ -12,7 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | @LETHESHIYING | | | Cổng, sổ mô hình, báo cáo 1 và 5, B5, Charter và tích hợp. |
 | 2 | @kienHD03 | | | Tái hiện, điều tra T6, báo cáo 3 và B3. |
-| 3 | @emvuthosan (đề xuất) | | | Ngưỡng, sáu tháng giám sát, báo cáo 2 và 4, B1 và B4. |
+| 3 | @emvuthosan | | | Ngưỡng, sáu tháng giám sát, báo cáo 2 và 4, B1 và B4. |
 | 4 | @bngcVu (đề xuất) | | | Đối chiếu ca thật, B0 và B2, tổng hợp Phần B và ma trận. |
 
 Xem [phân công và điều kiện bàn giao](PHAN-CONG.md).
@@ -41,6 +41,12 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: hoàn thiện bảng tái hiện quyết định V1–V8 (`ngay-11/tai-hien.csv`) và kiểm tra đạt bằng `scripts/kiem_tai_hien.py`; chạy phát lại `scripts/tai_hien.py` cho T5, T6 và quyết định mẫu `Q04002` (đối chiếu mã băm `2d8267ed`, điểm `0.5534`, ngưỡng `0.58` so với `0.50`); viết mục 3 báo cáo vòng đời điều tra T6 với đầy đủ mẫu số hai giới (36/268 nữ, 48/532 nam), số hồ sơ nhân viên vẫn duyệt (44/84), thẩm quyền duyệt và nơi ghi nhận thay đổi.
 - Điều học được: biểu đồ trôi dữ liệu đầu vào (PSI) không phát hiện được thay đổi cấu hình không kiểm soát như việc nâng ngưỡng 0.50 lên 0.58 ở T6; chỉ có vết kiểm toán đầy đủ (sổ đăng ký có mã băm, nhật ký quyết định đúng lúc chấm và nhật ký thay đổi) mới tái hiện được quyết định cũ, và khi đánh giá tác động theo giới cần tính theo tỷ lệ trên mẫu số từng nhóm thay vì chỉ nhìn số lượng tuyệt đối.
+
+### @emvuthosan
+
+- Việc đã làm với hỗ trợ của Claude Code: bốn cặp ngưỡng, nhật ký giám sát sáu tháng, mục 2 và 4 báo cáo.
+- Bàn giao cho Role 1: bốn cặp ngưỡng trùng đề xuất trong Charter. Điểm nên xem lại là TY_LE_KHOP (dừng 0.60): ở T6 tỷ lệ khớp 0.66 không báo gì dù ngưỡng quyết định đã bị đổi, nên cần thêm kiểm tra cấu hình đang chạy với sổ mô hình.
+- Điều học được:
 
 ### @ten-github
 

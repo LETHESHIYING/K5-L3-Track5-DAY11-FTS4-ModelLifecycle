@@ -11,3 +11,4 @@
 ## Nguồn đã kiểm lại
 
 - [Sổ mô hình](../ket-qua/so-mo-hinh.json), [bảng sáu tháng](../ket-qua/theo-doi.md), [nhật ký thay đổi](../du-lieu/nhat-ky-thay-doi.csv), [cổng và phân quyền](../du-lieu/tom-tat-vong-doi-mo-hinh.md). Đã chạy `python scripts/tai_hien.py --thang T6` trên mô hình đã đăng ký.
+- Phần Role 3 (`nguong.csv`, `nhat-ky-giam-sat.csv`, mục 2 và 4 của báo cáo, gồm cả việc đề xuất ngưỡng và xếp loại từng tháng) do trợ lý AI Claude Code soạn theo yêu cầu của @emvuthosan, số liệu lấy từ [bảng sáu tháng](../ket-qua/theo-doi.md) và [cảnh báo](../ket-qua/canh-bao.md).
