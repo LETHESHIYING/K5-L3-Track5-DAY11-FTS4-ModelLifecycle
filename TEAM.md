@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 11
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo ma trận kiểm soát của chúng tôi**
+- **Tên nhóm** FTS4
+- **Lớp** K5-L3 · Track 5
+- **Nhóm đọc chéo ma trận kiểm soát của chúng tôi** Chờ xác nhận
 
 ## Thành viên
 
@@ -10,23 +10,32 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | @LETHESHIYING | | | Cổng, sổ mô hình, báo cáo 1 và 5, B5, Charter và tích hợp. |
+| 2 | @kienHD03 | | | Tái hiện, điều tra T6, báo cáo 3 và B3. |
+| 3 | @emvuthosan (đề xuất) | | | Ngưỡng, sáu tháng giám sát, báo cáo 2 và 4, B1 và B4. |
+| 4 | @bngcVu (đề xuất) | | | Đối chiếu ca thật, B0 và B2, tổng hợp Phần B và ma trận. |
+
+Xem [phân công và điều kiện bàn giao](PHAN-CONG.md).
 
 ## Vai trong ba chu trình và Lab 11
 
-Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdown), **Người đọc** (đọc to dữ liệu, bản tóm tắt, đối chiếu số với `ket-qua/`, giữ giờ), **Người chạy** (chạy script, ghi kết quả vào `ngay-11/lab-11.md`).
+Lịch dự kiến theo số Role. Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdown), **Người đọc** (đọc to dữ liệu, bản tóm tắt, đối chiếu số với `ket-qua/`, giữ giờ), **Người chạy** (chạy script, ghi kết quả vào `ngay-11/lab-11.md`).
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Cổng và bằng chứng | | | |
-| Chu trình 2 · Tái hiện quyết định | | | |
-| Chu trình 3 · Ngưỡng | | | |
-| Lab 11 | | | |
+| Chu trình 1 · Cổng và bằng chứng | 1 | 2 | 3 |
+| Chu trình 2 · Tái hiện quyết định | 2 | 3 | 4 |
+| Chu trình 3 · Ngưỡng | 3 | 4 | 1 |
+| Lab 11 | 4 | 1 | 2 |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
+
+### @LETHESHIYING
+
+- Việc đã làm với hỗ trợ của Codex: hoàn thiện năm cổng, tạo sổ 2.0 gồm cả lần chuyển bị từ chối, soạn đề xuất cho Ủy ban và tích hợp Charter.
+- Điều học được: thành viên tự bổ sung sau khi xem lại lần từ chối ở bước 2.
 
 ### @ten-github
 

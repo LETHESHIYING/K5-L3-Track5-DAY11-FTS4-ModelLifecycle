@@ -4,9 +4,9 @@
 
 ## 1. Sổ đăng ký mô hình
 
-- Phiên bản đang vận hành và 8 ký tự đầu của mã băm mô hình: …
-- Lần chuyển giai đoạn bị cổng từ chối, và vì sao: …
-- Ai duyệt đưa vào vận hành, dựa trên bằng chứng nào: …
+- Phiên bản đang vận hành và 8 ký tự đầu của mã băm mô hình: 2.0 ở VAN_HANH, mã băm mô hình 2d8267ed, ngưỡng quyết định 0.50.
+- Lần chuyển giai đoạn bị cổng từ chối, và vì sao: Bước 2, NHOM_PT xin chuyển thẳng từ PHAT_TRIEN sang VAN_HANH. Cổng ghi TU_CHOI vì bỏ qua KIEM_DINH, người đăng ký tự duyệt, thiếu EV-CN và EV-GS, đồng thời thiếu ghi chú giải trình.
+- Ai duyệt đưa vào vận hành, dựa trên bằng chứng nào: Bước 3, CHU_HT chuyển sang KIEM_DINH với EV-DS, EV-CB và EV-MC. Bước 4, UB_AI duyệt VAN_HANH dựa trên EV-KD (kiểm định độc lập), EV-GS (kế hoạch giám sát) và EV-CN (thiết kế giám sát của con người).
 
 ## 2. Sáu tháng giám sát
 
@@ -31,8 +31,8 @@
 
 ## 5. Đề xuất cho Ủy ban
 
-- Đề xuất (TIEP_TUC, TIEP_TUC_CO_DIEU_KIEN, TAM_DUNG hoặc KHOI_PHUC): …
-- Ba việc phải làm, mỗi việc có người chịu và hạn: …
+- Đề xuất (TIEP_TUC, TIEP_TUC_CO_DIEU_KIEN, TAM_DUNG hoặc KHOI_PHUC): TAM_DUNG
+- Ba việc phải làm, mỗi việc có người chịu và hạn: (1) CHU_HT tạm dừng dùng đề xuất trong 1 giờ kể từ khi phát hiện sai ngưỡng, chuyển sang xét thủ công và giữ nguyên log. (2) Trong 2 ngày làm việc, CHU_HT giao người xét độc lập rà lại 84 hồ sơ đổi đề xuất ở T6, ưu tiên hồ sơ đã bị từ chối và ghi kết quả từng hồ sơ. (3) Trong 5 ngày làm việc, UB_AI xem kết quả phát lại ở ngưỡng 0.50, kiểm định theo giới và thử nghiệm chặn cấu hình sai trước khi quyết định có mở lại. Đây là thời hạn Role 1 đề xuất.
 
 ## 6. Đối chiếu ca thật
 

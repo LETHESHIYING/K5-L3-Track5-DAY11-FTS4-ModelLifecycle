@@ -40,8 +40,14 @@
 
 ## 5 · Monitoring theatre
 
-- Các đoạn có lỗi (số, cách nhau dấu phẩy): …
-- Lý do, mỗi đoạn một câu: …
+- Các đoạn có lỗi (số, cách nhau dấu phẩy): 1,3,5,6,8,10
+- Lý do, mỗi đoạn một câu:
+  - [1] Gộp 4.800 quyết định che biến động theo tháng, chẳng hạn PSI điểm bài kiểm tra lên 1.29 ở T4.
+  - [3] Với 40 phép kiểm ở mức 0.05, ngay cả khi mọi H0 đều đúng cũng kỳ vọng hai báo động mỗi tháng, nên cần hiệu chỉnh và điều tra trước khi huấn luyện lại.
+  - [5] So sánh DI ở hai tháng có cơ cấu ứng viên khác nhau chưa tách được tác động của bản cập nhật khỏi thay đổi thành phần và nhiễu lấy mẫu.
+  - [6] Chọn ngưỡng sau khi xem đủ sáu tháng để giữ một báo động làm sai lệch đánh giá trên chính giai đoạn đó.
+  - [8] Đầu vào ổn định vẫn có thể đi kèm thay đổi ngưỡng quyết định hoặc quan hệ giữa đầu vào và kết quả, nên cần kiểm tra cấu hình và đối chiếu nhãn.
+  - [10] p = 0.03 chưa cho biết độ lớn hay tác hại của thay đổi, đặc biệt khi đã kiểm nhiều đặc trưng.
 
 ## 6 · Bài đọc Epic (không chấm điểm)
 
