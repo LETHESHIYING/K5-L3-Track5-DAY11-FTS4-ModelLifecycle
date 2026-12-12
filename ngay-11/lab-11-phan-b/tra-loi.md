@@ -6,10 +6,12 @@
 
 | Câu | H0 | H1 | α | Một phía hay hai phía |
 |---|---|---|---|---|
-| PSI tháng t | … | … | … | … |
-| Đặc trưng × tháng | … | … | … | … |
-| Tỷ lệ duyệt theo thời gian | … | … | … | … |
-| DI giới tính tháng t | … | … | … | … |
+| PSI tháng t | Tháng t là mẫu ngẫu nhiên n = 800 rút từ cùng phân phối với hồ sơ kiểm định; PSI > 0 chỉ do nhiễu lấy mẫu | Phân phối ít nhất một đặc trưng của tháng t đã khác lúc kiểm định | 0.01 cho PSI lớn nhất trong 4 đặc trưng (so với phân phối bootstrap) | Một phía (chỉ phía PSI lớn; PSI không âm) |
+| Đặc trưng × tháng | Phân phối các khoảng của đặc trưng trong tháng giống lúc kiểm định | Phân phối đã khác ở ít nhất một khoảng | 0.05 mỗi ô; với 24 ô dùng thêm Bonferroni (0.05/24) và Benjamini–Hochberg (FDR 0.05) | Một phía theo thống kê χ² (chỉ đuôi lớn; không đặt trước hướng thay đổi của từng khoảng) |
+| Tỷ lệ duyệt theo thời gian | Tỷ lệ đề xuất duyệt giữ mức lúc kiểm định, không có điểm đổi | Mức trung bình đã dịch chuyển từ một quyết định nào đó | CUSUM k = 0.5, h = 5, tương ứng khoảng 1/465 báo động sai mỗi quan sát mỗi phía (ARL0 ≈ 465) | Hai phía (cả tăng lẫn giảm) |
+| DI giới tính tháng t | DI thật của tháng t ≥ 0.80 (không có tác động bất lợi) | DI thật của tháng t < 0.80 | 0.025 một phía, tương đương KTC bootstrap 95% hai phía: bác bỏ H0 khi cận trên KTC < 0.80; KTC chứa 0.80 nghĩa là chưa đủ bằng chứng chứ không phải đạt | Một phía (chỉ phía DI thấp) |
+
+Đăng ký trước khi chạy `scripts/kiem_dinh.py`; chưa ai trong nhóm xem `ket-qua/phan-b-*.md`.
 
 ## 1 · PSI dưới H0
 
