@@ -37,6 +37,11 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Việc đã làm với hỗ trợ của Codex: hoàn thiện năm cổng, tạo sổ 2.0 gồm cả lần chuyển bị từ chối, soạn đề xuất cho Ủy ban và tích hợp Charter.
 - Điều học được: thành viên tự bổ sung sau khi xem lại lần từ chối ở bước 2.
 
+### @kienHD03
+
+- Việc đã làm: hoàn thiện bảng tái hiện quyết định V1–V8 (`ngay-11/tai-hien.csv`) và kiểm tra đạt bằng `scripts/kiem_tai_hien.py`; chạy phát lại `scripts/tai_hien.py` cho T5, T6 và quyết định mẫu `Q04002` (đối chiếu mã băm `2d8267ed`, điểm `0.5534`, ngưỡng `0.58` so với `0.50`); viết mục 3 báo cáo vòng đời điều tra T6 với đầy đủ mẫu số hai giới (36/268 nữ, 48/532 nam), số hồ sơ nhân viên vẫn duyệt (44/84), thẩm quyền duyệt và nơi ghi nhận thay đổi.
+- Điều học được: biểu đồ trôi dữ liệu đầu vào (PSI) không phát hiện được thay đổi cấu hình không kiểm soát như việc nâng ngưỡng 0.50 lên 0.58 ở T6; chỉ có vết kiểm toán đầy đủ (sổ đăng ký có mã băm, nhật ký quyết định đúng lúc chấm và nhật ký thay đổi) mới tái hiện được quyết định cũ, và khi đánh giá tác động theo giới cần tính theo tỷ lệ trên mẫu số từng nhóm thay vì chỉ nhìn số lượng tuyệt đối.
+
 ### @ten-github
 
 - Việc đã làm:
