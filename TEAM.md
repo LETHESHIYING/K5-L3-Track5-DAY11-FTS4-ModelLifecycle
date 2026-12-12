@@ -48,7 +48,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Bàn giao cho Role 1: bốn cặp ngưỡng trùng đề xuất trong Charter. Điểm nên xem lại là TY_LE_KHOP (dừng 0.60): ở T6 tỷ lệ khớp 0.66 không báo gì dù ngưỡng quyết định đã bị đổi, nên cần thêm kiểm tra cấu hình đang chạy với sổ mô hình.
 - Điều học được:
 
-### @ten-github
+### @bngcVu
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm với hỗ trợ của Claude Code: đăng ký trước giả thuyết B0 (H0, H1, α, chiều kiểm định cho bốn câu) và commit riêng trước khi chạy `scripts/kiem_dinh.py`; chạy `da-kiem` và điền B2 (6/24 báo động chưa hiệu chỉnh, 5/24 sau Bonferroni và BH, ô bị loại là T5 · Loại xe); viết mục 6 báo cáo đối chiếu Knight Capital (97 email trước giờ mở cửa theo lệnh SEC ¶19), Apple Card/NYDFS và SR 11-7; điền ma trận tám kiểm soát G1–G5, GS, TD, NG và kiểm bằng `scripts/kiem_ma_tran.py`. Hai con số Apple Card và SR 11-7 chưa đối chiếu được với văn bản gốc và còn ghi "CẦN ĐỐI CHIẾU".
+- Điều học được: một báo động chưa hiệu chỉnh không đủ để kết luận, vì với 24 phép kiểm ở α = 0.05 ta kỳ vọng 1.2 báo động sai; và cần đăng ký giả thuyết trước khi nhìn số để không rơi vào HARKing. Mỗi kiểm soát trong ma trận phải gắn với một chức danh có thẩm quyền và một bằng chứng gọi được tên, chứ không phải bên kỹ thuật vận hành. Số liệu từ báo chí không thay được văn bản gốc khi trích dẫn.
